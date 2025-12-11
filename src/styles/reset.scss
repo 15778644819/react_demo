@@ -1,0 +1,345 @@
+// Reset default browser styles
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+// HTML5 display-role reset for older browsers
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+html,
+body {
+  line-height: 1;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol";
+  background-color: #ffffff00;
+  margin: 0 !important;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+
+// Input and button reset
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  border: none;
+  outline: none;
+}
+
+// Anchor tag reset
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+// Remove appearance of buttons, inputs, etc. in various browsers
+button,
+input {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -o-appearance: none;
+}
+
+// Make sure textarea resizes properly
+textarea {
+  resize: vertical;
+}
+
+// Remove focus outline on buttons and inputs when clicked
+button:focus,
+input:focus,
+textarea:focus {
+  outline: none;
+}
+
+// Reset form elements
+input[type="search"] {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+button {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+// Set default styles for disabled elements
+button[disabled],
+input[disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.van-field__control::placeholder {
+  font-weight: 400;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.5) !important;
+  /* 其他样式 */
+}
+
+/* 在你的全局样式文件中 */
+.van-toast {
+  background-color: rgba(0, 0, 0, 0.7) !important;
+  /* 黑色背景，你可以调整透明度 */
+  color: #fff !important;
+  /* 文字颜色设置为白色 */
+  padding: 10px 20px;
+  /* 调整内边距，如果需要 */
+  border-radius: 4px;
+  /* 调整边框圆角，如果需要 */
+}
+
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 5px solid #f3f3f3;
+  /* 外圈颜色 */
+  border-top: 5px solid #3498db;
+  /* 顶部颜色，可以换成你喜欢的颜色 */
+  border-radius: 50%;
+  margin: 0 auto;
+  /* 让它成为一个圆 */
+  animation: spin 1s linear infinite;
+  /* 旋转动画 */
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+// 检查是否是阿语文字反转
+.type-lang1 {
+  direction: ltr;
+  // text-align: right;
+}
+
+.type-lang2 {
+  direction: rtl;
+}
+
+/* 假设弱网环境下提示的类名是 .network-warning */
+.network-warning,
+/* 其他相关提示的类 */
+.loading-text,
+.error-message {
+  display: none !important;
+}
+
+.custom-video {
+  width: 100%;
+  /* 设置视频宽度 */
+  height: auto;
+  /* 根据宽度等比例缩放高度 */
+  /* 其他样式，比如边框、圆角等 */
+  border: none;
+  /* 去除边框 */
+  outline: none;
+  /* 去除轮廓 */
+}
+
+.num_line {
+  margin: 0 2px;
+}
+
+.video-container {
+  position: relative;
+  max-width: 100%;
+  max-height: 100%;
+  /* 限制最大高度，避免全屏过度缩放 */
+  overflow: hidden;
+  /* 防止视频或弹窗溢出 */
+}
+
+.type5_style{
+  font-size: 10px !important;
+  text-align: center;
+  transform: translateY(-10px);
+  line-height: 13px;
+}
+
+video {
+  /* 去除边框 */
+  border: none;
+  /* 去除轮廓 */
+  outline: none;
+  /* 去除背景颜色 */
+  background-image: none !important;
+  /* 去除浏览器自带的控件（如果你不想要它们） */
+  /* controls 属性需要保留在 video 标签中，除非你打算使用自定义控件 */
+  /* -webkit-appearance: none; */
+  /* 对于一些旧的 WebKit 浏览器 */
+
+  /* 设置宽高比 */
+  // width: 100%;
+  /* 或者具体的像素值 */
+  // height: auto;
+  /* 保持宽高比 */
+  /* 如果视频不希望被缩放，可以设置以下属性 */
+  object-fit: contain;
+  /* 保持视频的宽高比，同时填充容器 */
+  /* 或者 */
+  object-fit: cover;
+  /* 覆盖整个容器，可能会裁剪视频的某些部分 */
+}
+.adm-center-popup-wrap {
+
+}

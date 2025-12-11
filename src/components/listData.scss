@@ -1,0 +1,298 @@
+.list_data {
+  .list_data_box {
+    position: relative;
+    margin-top: 50px;
+
+    width: 100%;
+    // display: flex;
+    min-height: 116px;
+    // opacity: 1;
+    background: #ffffff;
+    // border-radius: 4px;
+  }
+  .list_data_top {
+    position: relative;
+    margin-top: 50px;
+
+    width: 100%;
+    display: flex;
+    min-height: 116px;
+    opacity: 1;
+    background: #ffffff;
+    border-radius: 4px;
+  }
+  .data_type {
+    position: absolute;
+    top: -30px;
+    font-size: 18px;
+  }
+  .data_icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 16px;
+  }
+  .icon_lifet {
+    position: absolute;
+    width: 6px;
+    height: 116px;
+    opacity: 1;
+    background: #52c41a;
+    left: 0;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+  }
+  .icon_lifet1 {
+    background: #6078ff;
+  }
+  .icon_lifet2 {
+    background: #e3b016;
+  }
+  .component_type2,
+  .component_type3 {
+    background: #d9d9d9;
+  }
+  .data_box_left {
+    .left_top {
+      width: 124px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-left: 40px;
+      margin-top: 15px;
+      & > div:first-child {
+        width: 44px;
+        height: 22px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        opacity: 1;
+        font-size: 12px;
+        background: #e6e8f2;
+        border-radius: 4px;
+        padding: 10px;
+      }
+      & > div:last-child {
+        width: 72px;
+        height: 22px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        opacity: 1;
+        border-radius: 20px;
+        padding-right: 8px;
+        padding-left: 8px;
+        background: #f4d7c3;
+      }
+    }
+  }
+  .left_conter {
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+    margin-top: 15px;
+    .icon {
+      margin: 0 5px;
+    }
+    & > div:first-child {
+      font-size: 14px;
+      color: #0b0b0bd9;
+      font-weight: 700;
+    }
+    & > div:last-child {
+      font-size: 14px;
+      color: #2b4096;
+    }
+  }
+  .left_conter2 {
+    div {
+      width: 296px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+  .left_bottom {
+    margin-top: 10px;
+    margin-left: 40px;
+    display: flex;
+    align-items: center;
+    color: #0b0b0b73;
+    font-size: 12px;
+    & > div:first-child,
+    & > div:last-child {
+      display: flex;
+      align-items: center;
+      // width: 118px;
+      height: 22px;
+    }
+    .image {
+      position: relative;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1px solid rgba(204, 159, 159, 0.295);
+      display: flex;
+      color: #000;
+      background: rgb(163, 163, 224);
+      align-items: center;
+      justify-content: center;
+    }
+    .image1 {
+      left: -5px;
+      background: pink;
+      z-index: 100;
+    }
+    .image2 {
+      left: -10px;
+      background: rgb(162, 159, 174);
+      z-index: 100;
+    }
+    .image3 {
+      left: -15px;
+      background: rgb(145, 182, 189);
+      z-index: 100;
+    }
+    .remaining {
+      width: 18px;
+      height: 18px;
+      left: -15px;
+      background: #00000096;
+    }
+  }
+  .data_box_conter {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 350px;
+    width: 232px;
+    height: 76px;
+    font-size: 15px;
+    color: #000;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    .icon {
+      margin: 15px auto;
+    }
+  }
+  .data_box_conter::after {
+    position: absolute;
+    content: "";
+    left: 0;
+    width: 1px;
+    height: 64px;
+    background: #ececec;
+    z-index: 1000;
+  }
+  .data_box_conter::before {
+    position: absolute;
+    content: "";
+    right: 0;
+    width: 1px;
+    height: 64px;
+    background: #ececec;
+    z-index: 1000;
+  }
+  .data_box_conter2,
+  .data_box_conter3 {
+    width: 332px !important;
+  }
+  .data_box_conter_2 {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 600px;
+    width: 280px;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .time_style2,
+  .time_style3 {
+    width: 390px !important;
+    left: 682px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .data_box_conter_2::before {
+    position: absolute;
+    content: "";
+    right: 0;
+    width: 1px;
+    height: 64px;
+    background: #ececec;
+    z-index: 1000;
+  }
+  .data_box_right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 100px;
+    width: 96px;
+    height: 32px;
+    opacity: 1;
+    border-radius: 2px;
+    background-color: #2b4096;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .data_box_right1,
+  .data_box_right2 {
+    color: #2b4096;
+    background: #ffffff;
+    border: 1px solid #2b4096;
+    box-sizing: border-box;
+  }
+  .list_data_icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 50px;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    opacity: 1;
+    background: #e6e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  .list_data_style {
+    // position: relative;
+    bottom: 0;
+    background: #ffffff;
+
+    width: 100%;
+    > div {
+      width: 90%;
+      margin: 0 auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 46px;
+    }
+     > div:nth-child(odd){
+      border: 1px solid rgb(0, 85, 255);
+     }
+          > div:nth-child(even){
+      border: 1px solid rgb(88, 40, 100);
+     }
+     >div:hover{
+      background: #000;
+      color: #ffffff;
+     }
+  }
+}

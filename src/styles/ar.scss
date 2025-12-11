@@ -1,0 +1,262 @@
+.home2 {
+  direction: rtl;
+  padding-top: 315px;
+  width: 100vw;
+  height: 100vh;
+  background: #241d1f url("@/assets/image/head-arbg.png") no-repeat top center !important;
+  background-size: 100% auto !important;
+  .tips_text {
+    font-family: "MyriadArabic-Regular";
+  }
+  .head {
+    .rule_icon {
+      margin-right: 10px;
+    }
+  }
+  .rule_tips {
+    font-size: 14px !important;
+  }
+
+  .rule_text {
+    text-align: right;
+  }
+
+  .gift_box {
+    padding: 25px 0px 0px;
+
+    .title {
+      font-size: 16px;
+      // background: url("@/assets/image/gift_title_bgar.png") no-repeat;
+      // background-size: 100% 100%;
+      // background-position: center;
+    }
+
+    .gift_num {
+      width: 120px;
+      margin-right: 25px;
+    }
+
+    .speed_li1 {
+      right: -20px;
+    }
+
+    .speed_li2 {
+      right: 61px;
+    }
+
+    .speed_li3 {
+      right: 140px;
+    }
+
+    .speed_li4 {
+      right: 220px;
+    }
+
+    .set_icon_left {
+      right: 10px;
+      background: url("@/assets/image/icon-right.png") no-repeat;
+      background-size: 100% 100%;
+      background-position: center;
+    }
+
+    .set_icon_right {
+      left: 10px;
+      background: url("@/assets/image/icon-left.png") no-repeat;
+      background-size: 100% 100%;
+      background-position: center;
+    }
+
+    .try {
+      left: 0px;
+      background: url("@/assets/image/tryar.png") no-repeat;
+      background-size: 100% 100%;
+      background-position: center;
+    }
+
+    .speed_bg {
+      background: url("@/assets/image/speed_bgar.png") no-repeat;
+      background-size: 100% 100%;
+      background-position: center;
+      top: 207px;
+      right: -6px;
+    }
+
+    .speed_px2 {
+      left: 33.3%;
+    }
+
+    .speed_px3 {
+      left: 66.6%;
+    }
+
+    // .set_data_li1 {
+    //   right: -15px;
+    //   top: -30px !important;
+    // }
+    // .set_data_li2 {
+    //   img {
+    //     margin-left: -2px;
+    //   }
+    // }
+    // .set_data_li3 {
+    //   left: -15px;
+    //   top: -30px !important;
+    // }
+  }
+
+  .ranking_box {
+    .ranking_three {
+      .three_li1 {
+        top: 100px;
+        left: 50%;
+        // width: 151px !important;
+        // height: 263px !important;
+        transform: translateX(-50%);
+        background: url("@/assets/image/three_top1_bg.png") no-repeat;
+        background-size: 100% 100%;
+        background-position: center;
+
+        .image_bg {
+          top: 45px;
+          // width: 126px !important;
+          // height: 91px !important;
+          background: url("@/assets/image/three_top_image1_bg.png") no-repeat;
+          background-size: 100% 100%;
+          background-position: center;
+        }
+
+        .three_image {
+          img {
+            // transform: translateX(-24px);
+            // top: 35px !important;
+            // top: 106px !important;
+          }
+        }
+
+        .three_name {
+          width: 50%;
+          // margin-top: 20px;
+        }
+      }
+
+      .three_li2 {
+        right: 15px;
+        top: 170px;
+        background: url("@/assets/image/three_top2_bg.png") no-repeat;
+        background-size: 100% 100%;
+        background-position: center;
+
+        .image_bg {
+          top: 30px;
+          background: url("@/assets/image/three_top_image2_bg.png") no-repeat;
+          background-size: 100% 100%;
+          background-position: center;
+        }
+
+        // .three_num {
+        //   width: 109px;
+        //   height: 62px;
+        //   background: url("@/assets/image/three_libg2.png") no-repeat;
+        //   background-size: 100% 100%;
+        //   background-position: center;
+        // }
+      }
+
+      .three_li3 {
+        left: 15px;
+        top: 170px;
+        background: url("@/assets/image/three_top3_bg.png") no-repeat;
+        background-size: 100% 100%;
+        background-position: center;
+
+        .image_bg {
+          top: 30px;
+          background: url("@/assets/image/three_top_image3_bg.png") no-repeat;
+          background-size: 100% 100%;
+          background-position: center;
+        }
+
+        // .three_num {
+        //   width: 109px;
+        //   height: 62px;
+        //   background: url("@/assets/image/three_libg3.png") no-repeat;
+        //   background-size: 100% 100%;
+        //   background-position: center;
+        // }
+      }
+    }
+
+    .ranking_three {
+      .three_name {
+        text-align: right;
+      }
+    }
+
+    .ranking_seven {
+      .seven_li {
+        background: url("@/assets/image/ranking_seven_ar_bg.png") no-repeat;
+        background-size: 100% 100%;
+        background-position: center;
+      }
+
+      .seven_image {
+        margin-left: 10px;
+        margin-right: 13px;
+      }
+
+      .seven_name {
+        text-align: right;
+      }
+
+      .seven_num {
+        left: 10px;
+      }
+    }
+  }
+  .ranking_three_bg {
+    background: url("@/assets/image/ranking_threear_bg.png") no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+  }
+  .own_info {
+    background: url("@/assets/image/own_ar_bg.png") no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+
+    .info_image {
+      margin-left: 13px;
+      margin-right: 15px;
+    }
+
+    .info_name {
+      text-align: right;
+    }
+
+    .info_num {
+      left: 20px;
+    }
+  }
+
+  .popup_box {
+    .popup_gift_icon {
+      background: linear-gradient(to right, #00000000, rgba(170, 87, 45, 1));
+
+      img {
+        margin-left: 16px;
+        margin-right: 12px;
+      }
+    }
+  }
+
+  .time_box {
+    .time_num {
+      flex-direction: row-reverse;
+    }
+  }
+  .video_close {
+    left: 20px;
+  }
+  .info_index {
+    margin-left: 10px;
+  }
+}
