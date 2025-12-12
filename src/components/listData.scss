@@ -13,7 +13,6 @@
   .list_data_top {
     position: relative;
     margin-top: 50px;
-
     width: 100%;
     display: flex;
     min-height: 116px;
@@ -55,20 +54,19 @@
     background: #d9d9d9;
   }
   .data_box_left {
+    padding-top: 15px;
     .left_top {
       width: 124px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       margin-left: 40px;
-      margin-top: 15px;
       & > div:first-child {
         width: 44px;
         height: 22px;
         display: flex;
         align-items: center;
         justify-content: center;
-
         opacity: 1;
         font-size: 12px;
         background: #e6e8f2;
@@ -276,23 +274,24 @@
     background: #ffffff;
 
     width: 100%;
+    padding-bottom: 10px;
     > div {
       width: 90%;
-      margin: 0 auto 0;
+      margin: 0 auto 10px;
       display: flex;
       align-items: center;
       justify-content: center;
       height: 46px;
     }
-     > div:nth-child(odd){
+    > div:nth-child(odd) {
       border: 1px solid rgb(0, 85, 255);
-     }
-          > div:nth-child(even){
+    }
+    > div:nth-child(even) {
       border: 1px solid rgb(88, 40, 100);
-     }
-     >div:hover{
+    }
+    > div:hover {
       background: #000;
       color: #ffffff;
-     }
+    }
   }
 }
